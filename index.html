@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>MAKINAMON - Versión Máquina</title>
+<style>
+  html, body {
+    margin: 0; padding: 0;
+    background: #1a1a22;
+    height: 100%;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    font-family: monospace;
+    color: #c8c8d8;
+  }
+  .shell {
+    background: #b8b0c8;
+    padding: 28px 24px 40px;
+    border-radius: 12px 12px 48px 12px;
+    box-shadow: 0 8px 24px rgba(0,0,0,.6), inset 0 2px 2px rgba(255,255,255,.4);
+  }
+  .screen-frame {
+    background: #404048;
+    padding: 18px 30px;
+    border-radius: 8px 8px 28px 8px;
+  }
+  canvas {
+    display: block;
+    width: 480px; height: 432px;
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+    background: #000;
+  }
+  .brand {
+    text-align: center; margin-top: 10px;
+    color: #403858; font-weight: bold; font-style: italic;
+    letter-spacing: 1px; font-size: 14px;
+  }
+  .controls { margin-top: 14px; font-size: 12px; text-align: center; line-height: 1.7; }
+  kbd {
+    background: #33333d; padding: 1px 6px; border-radius: 4px;
+    border: 1px solid #555; font-size: 11px;
+  }
+</style>
+</head>
+<body>
+  <div class="shell">
+    <div class="screen-frame">
+      <canvas id="game" width="160" height="144"></canvas>
+    </div>
+    <div class="brand">MAKINAMON&trade; COLOR</div>
+  </div>
+  <div class="controls">
+    <kbd>&larr;&uarr;&darr;&rarr;</kbd> moverse &nbsp;
+    <kbd>Z</kbd>/<kbd>Enter</kbd> aceptar &nbsp;
+    <kbd>X</kbd> cancelar &nbsp;
+    <kbd>M</kbd> música on/off
+  </div>
+  <script src="sprites.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
